@@ -1,0 +1,5 @@
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Optional — only needed for scripts/analyze.py --summarize (L3)
+anthropic>=0.40.0
